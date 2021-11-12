@@ -1,4 +1,4 @@
-+ Maisie - Human
-+ Al - Also human
++ Maisie 
++ Al 
 + Jon
 + Yehuda
