@@ -1,0 +1,1 @@
+MovieFridays is a web application.
