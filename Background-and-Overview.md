@@ -1,1 +1,1 @@
-MovieFridays is a web application.
+MovieFridays is a web application which allows users to join or create a group, which allows them to rate and review movies as a collective. The application will have options to create or join a group, view all movies users in your group have watched/rated, add your own movies to the group, and view extended details about all movies added to the group.
